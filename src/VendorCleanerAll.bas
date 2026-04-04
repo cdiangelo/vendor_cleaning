@@ -995,8 +995,8 @@ Public Function LoadBudgetLines(ws As Worksheet) As BudgetLine()
     lastRow = ws.Cells(ws.Rows.Count, "A").End(xlUp).Row
 
     If lastRow < 2 Then
-        Dim empty(0 To 0) As BudgetLine
-        LoadBudgetLines = empty
+        Dim emptyArr(0 To 0) As BudgetLine
+        LoadBudgetLines = emptyArr
         Exit Function
     End If
 
